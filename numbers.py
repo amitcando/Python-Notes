@@ -50,9 +50,16 @@ am_i_man = True
 print("Am I man : ",am_i_man)
 print(type(am_i_man))
 
-am_i_man = False
-print("Am I man : ",am_i_man)
-print(type(am_i_man))
+# Boolean upcasting
+my_age = 23 + am_i_man          # Here added 1 in 23 because am_i_man is true and true represent 1
+print("My age : ",my_age)
+
+# Print integer in boolean format
+i_have_no_egg = 0
+print(bool(i_have_no_egg))
+
+i_have_one_egg = 1
+print(bool(i_have_one_egg))
 
 # String
 my_name_start_with = 'A'
