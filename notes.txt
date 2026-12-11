@@ -1,0 +1,6 @@
+Python is a high-level, interpreted programming language known for its readability, simplicity, and versatility in software development, data science, AI, and web applications.
+
+In python everything is an object
+
+mutable - it can be changed later
+immutable - it can't be changed later
