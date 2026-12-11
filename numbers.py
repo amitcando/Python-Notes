@@ -55,11 +55,11 @@ my_age = 23 + am_i_man          # Here added 1 in 23 because am_i_man is true an
 print("My age : ",my_age)
 
 # Print integer in boolean format
-i_have_no_egg = 0
+i_have_no_egg = 0               # Print false only for 0, None , and some other limited words
 print(bool(i_have_no_egg))
 
 i_have_one_egg = 1
-print(bool(i_have_one_egg))
+print(bool(i_have_one_egg))     # Print true for almost all words except 0, None, and some other words
 
 # String
 my_name_start_with = 'A'
@@ -71,7 +71,7 @@ print("My name start with : ",my_name_start_with)
 print(type(my_name_start_with))
 
 # Floating point
-value_of_pi = 3.14
+value_of_pi = 3.14              # decimal also exist we need to improt from decimal package if we need long value after decimal(.)
 print("Value of Pi : ",value_of_pi)
 print(type(value_of_pi))
 
